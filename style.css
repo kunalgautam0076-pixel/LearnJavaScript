@@ -1,0 +1,8 @@
+button{
+    background-color: black;
+    color: aqua;
+    height: 500px;
+    width: 500px;
+    font-size: 100px;
+    border-radius: 20px;
+}
